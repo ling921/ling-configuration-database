@@ -2,7 +2,7 @@
 
 [English](README.md) | 简体中文
 
-[![构建](https://github.com/ling921/ling-configuration-database/actions/workflows/build.yml/badge.svg)](https://github.com/ling921/ling-configuration-database/actions/workflows/build.yml)
+[![Build](https://github.com/ling921/ling-configuration-database/actions/workflows/build.yml/badge.svg)](https://github.com/ling921/ling-configuration-database/actions/workflows/build.yml)
 [![NuGet](https://img.shields.io/nuget/v/Ling.Configuration.Database.svg)](https://www.nuget.org/packages/Ling.Configuration.Database/)
 
 基于 ADO.NET 的 `Microsoft.Extensions.Configuration` 配置提供程序，支持定时轮询和重载通知。项目只发布一个 NuGet 包；数据库驱动由使用方单独安装。
@@ -75,6 +75,6 @@ CREATE TABLE ConfigurationEntries (
 dotnet run --project samples/Ling.Configuration.Database.Sample
 ```
 
-## 许可证
+## 协议
 
-本项目采用 [MIT 许可证](LICENSE)。
+[MIT](LICENSE)

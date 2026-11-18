@@ -77,4 +77,4 @@ dotnet run --project samples/Ling.Configuration.Database.Sample
 
 ## License
 
-This project is licensed under the [MIT License](LICENSE).
+[MIT](LICENSE)
